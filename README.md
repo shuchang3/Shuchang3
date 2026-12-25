@@ -18,10 +18,9 @@ $ interests
 Backend Systems / AI / Software Engineering
 ```
 
-<!-- Uncomment after selecting your actual tools.
 ## 02 — Toolbox
 
-<img src="https://skillicons.dev/icons?i=python,java,go,docker,redis,mysql,git&amp;theme=light" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=python,java,docker,redis,mysql,git&amp;theme=light" alt="Tech stack" />
 -->
 
 <!-- Uncomment after adding real projects.
@@ -33,12 +32,6 @@ Backend Systems / AI / Software Engineering
 -->
 
 ## 04 — Keep growing
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shuchang&amp;bg_color=F4F7F5&amp;color=426E60&amp;line=7BAF85&amp;point=527C92&amp;area=true&amp;area_color=A7CDA3&amp;hide_border=true" alt="GitHub contribution activity" />
-</div>
-
-<!-- Change Shuchang to your actual GitHub username if necessary. -->
 
 ---
 
