@@ -1,46 +1,48 @@
-<img
+<div align="center">
+  <img src="./banner.svg" width="100%" alt="Hi, I'm Shuchang — Backend and AI" />
+  <h3>I make things for fun.</h3>
+  <p>Software Engineer focusing on Backend / AI :)</p>
+  <img src="https://img.shields.io/badge/Backend-527C92?style=flat-square" alt="Backend" />
+  <img src="https://img.shields.io/badge/AI_Engineering-60866A?style=flat-square" alt="AI Engineering" />
+  <img src="https://img.shields.io/badge/Curiosity--driven-B58A52?style=flat-square" alt="Curiosity-driven" />
+</div>
 
-&#x20; width="300"
+## 01 — About me
 
-&#x20; src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code\&weight=700\&size=22\&color=0078D7\&vCenter=true\&pause=100000\&width=300\&height=45\&lines=Hi+\~+I'm+Shuchang"
+```text
+$ whoami
+A developer who enjoys building useful software
+and exploring how things work.
 
-&#x20; alt="Hi \~ I'm Shuchang"
+$ interests
+Backend Systems / AI / Software Engineering
+```
 
-/>
+<!-- Uncomment after selecting your actual tools.
+## 02 — Toolbox
 
+<img src="https://skillicons.dev/icons?i=python,java,go,docker,redis,mysql,git&amp;theme=light" alt="Tech stack" />
+-->
 
+<!-- Uncomment after adding real projects.
+## 03 — Selected projects
 
-<img
+| Project | Description | Stack |
+| --- | --- | --- |
+| [Project name](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY) | Problem, architecture and implementation | Actual stack |
+-->
 
-&#x20; align="right"
+## 04 — Keep growing
 
-&#x20; width="370"
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shuchang&amp;bg_color=F4F7F5&amp;color=426E60&amp;line=7BAF85&amp;point=527C92&amp;area=true&amp;area_color=A7CDA3&amp;hide_border=true" alt="GitHub contribution activity" />
+</div>
 
-&#x20; src="https://count.getloli.com/get/@Shuchang?theme=moebooru\&scale=1.0"
+<!-- Change Shuchang to your actual GitHub username if necessary. -->
 
-&#x20; alt="Shuchang"
+---
 
-/>
-
-
-
-
-
-<p>
-
-&#x20; <a href="https://www.xiaohongshu.com/user/profile/674047d1000000001d02ffc5">
-
-&#x20; </a>
-
-I make things for fun. 
-
-&#x20; 
-
-Software Engineer focusing on Backend / AI :)
-
-</p>
-
-
-
-<br clear="both"/>
-
+<div align="center">
+  <img width="180" src="https://count.getloli.com/get/@Shuchang?theme=moebooru&amp;scale=1.0" alt="Visitor counter" />
+  <img src="./footer.svg" width="100%" alt="Still curious. Still building." />
+</div>
