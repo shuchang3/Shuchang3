@@ -21,7 +21,7 @@ Backend Systems / AI / Software Engineering
 ## 02 — Toolbox
 
 <img src="https://skillicons.dev/icons?i=python,java,docker,redis,mysql,git&amp;theme=light" alt="Tech stack" />
--->
+
 
 <!-- Uncomment after adding real projects.
 ## 03 — Selected projects
